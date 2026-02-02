@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Analistips</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #000;
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .box {
+      text-align: center;
+      border: 1px solid #00ff88;
+      padding: 40px;
+      border-radius: 12px;
+    }
+    h1 { color: #00ff88; }
+    input, button {
+      width: 100%;
+      padding: 10px;
+      margin-top: 15px;
+    }
+    button {
+      background: #00ff88;
+      border: none;
+      font-weight: bold;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>Analistips</h1>
+    <p>Acceso privado · Prueba cerrada</p>
+    <input type="password" placeholder="Código de acceso" />
+    <button>Entrar</button>
+  </div>
+</body>
+</html>
+{
+  "routes": [
+    { "src": "/", "dest": "/index.html" }
+  ]
+}
